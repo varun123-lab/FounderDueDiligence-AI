@@ -138,7 +138,7 @@ export default function App() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
   const [result, setResult] = useState(null);
-  const [demoMode, setDemoMode] = useState(false);
+  const [demoMode, setDemoMode] = useState(true);
 
   const resultData = useMemo(() => normalizeResult(result), [result]);
   const canViewResults = Boolean(result) || demoMode;

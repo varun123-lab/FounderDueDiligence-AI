@@ -57,7 +57,11 @@ export default function UploadForm({ onSubmit, isLoading, demoMode }) {
           </p>
         </div>
       </div>
-      {demoMode ? <p className="demo-hint">ℹ️ Demo mode enabled. Analysis will return a sample report.</p> : null}
+      {demoMode ? (
+        <p className="demo-hint">
+          Demo mode is ready for judging. Click Load Sample Startup, then Generate Demo Analysis for the fastest walkthrough.
+        </p>
+      ) : null}
 
       <div className="upload-actions">
         <button className="secondary-button" type="button" onClick={handleLoadSample} disabled={isLoading}>
